@@ -1,0 +1,21 @@
+name: Tool or feature request
+description: Suggest a new tool or a change to an existing one.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+      description: The testing workflow you want your assistant to handle.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What happens today?
+      description: Which tools you use now and where they fall short.
+  - type: dropdown
+    id: client
+    attributes:
+      label: MCP client
+      options: [Claude Code, Cursor, VS Code, Claude Desktop, Other]

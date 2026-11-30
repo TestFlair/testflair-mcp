@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/TestFlair/testflair-mcp/blob/main/SECURITY.md
+    about: Please report security issues privately by email, not in a public issue.
+  - name: TestFlair documentation
+    url: https://docs.testflair.ai/mcp-server
+    about: Setup, the full tool reference and troubleshooting.
+  - name: Account, billing or Flairs
+    url: https://testflair.ai/help
+    about: Questions about your TestFlair account go to support.

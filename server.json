@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "ai.testflair/testflair",
+  "description": "AI test automation: requirements to test cases, Selenium/Playwright scripts, runs and bugs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://testflair.ai/mcp",
+  "repository": {
+    "url": "https://github.com/TestFlair/testflair-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.testflair.ai/mcp"
+    }
+  ]
+}

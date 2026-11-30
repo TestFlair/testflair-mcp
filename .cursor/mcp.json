@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "testflair": {
+      "type": "http",
+      "url": "https://mcp.testflair.ai/mcp"
+    }
+  }
+}

@@ -9,7 +9,7 @@
   <a href="https://testflair.ai/mcp"><img src="https://img.shields.io/badge/TestFlair-official_MCP_server-C52720" alt="TestFlair official MCP server"></a>
   <img src="https://img.shields.io/badge/connect-streamable_HTTP-3F3F46" alt="Connects over streamable HTTP">
   <img src="https://img.shields.io/badge/sign--in-browser_(OAuth)-3F3F46" alt="Browser sign-in with OAuth">
-  <img src="https://img.shields.io/badge/tools-30%2B-3F3F46" alt="More than 30 tools">
+  <img src="https://img.shields.io/badge/tools-50%2B-3F3F46" alt="More than 50 tools">
 </p>
 
 The official [Model Context Protocol](https://modelcontextprotocol.io) server for [TestFlair](https://testflair.ai). It lets the AI assistant in your editor work in TestFlair for you: create a project, turn a requirement into user stories, test cases and runnable Selenium or Playwright scripts, run them in the cloud, and file the bugs it finds. Every call runs with your own TestFlair account and permissions, against your real data.
@@ -121,7 +121,7 @@ flowchart LR
 
 ## What your assistant can do
 
-More than thirty tools, grouped the way the web app is. Tools marked **(Flairs)** run AI and spend credits. The full reference, with every parameter note, is in [docs/TOOLS.md](docs/TOOLS.md).
+More than fifty tools, grouped the way the web app is. Tools marked **(Flairs)** run AI and spend credits. The full reference, with every parameter note, is in [docs/TOOLS.md](docs/TOOLS.md).
 
 | Area | Tools |
 |---|---|
